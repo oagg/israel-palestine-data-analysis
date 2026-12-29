@@ -2,7 +2,7 @@
 
 Análisis exploratorio de la evolución temporal y el perfil demográfico de las víctimas registradas en el archivo histórico aportado. No representa una actualización del conflicto actual.
 
-**Autoría:** Omar Andrés Gordillo y Andrés Salazar. Proyecto de portafolio revisado a partir de ejercicios de Análisis de Datos de 2023; revisión en diciembre de 2026 con asistencia de Codex. Los ejemplos y simulaciones del curso se reconocen como material de partida.
+**Autoría:** Omar Andrés Gordillo y Andrés Salazar. 
 
 ## Vista previa
 
