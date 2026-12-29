@@ -1,0 +1,7 @@
+- El archivo contiene **11124 registros**, del **2000-10-02** al **2023-09-24**, según fecha del evento.
+- Entre los años intermedios, **2014** presenta el mayor conteo: **2332 registros**.
+- La región con mayor número de registros es **Gaza Strip**, con **7733** (69.5% del archivo).
+- La mediana de edad, excluyendo 129 valores ausentes, es **23.0 años**.
+- Se detectaron **7 filas exactamente duplicadas**; no se eliminan registros automáticamente.
+- La base solo contiene víctimas registradas. No permite calcular probabilidades de morir por edad, ciudadanía o género.
+- Se retiraron las regresiones exploratorias de ciudadanía y munición del informe principal: no responden a la pregunta descriptiva y las interpretaciones originales trataban categorías como cantidades ordenadas.

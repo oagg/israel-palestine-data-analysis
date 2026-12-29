@@ -1,0 +1,3 @@
+# Fuentes y trazabilidad
+
+Trabajo universitario conjunto de Omar Andrés Gordillo y Andrés Salazar. Archivos de partida: `Proyecto#1OAGG.Rmd`, `Proyecto Análisis.Rmd` y `ProyectoPt2.Rmd`. CSV local: `fatalities_isr_pse_conflict_2000_to_2023.csv`. Fuente probable, por nombre y esquema: [Kaggle / asaniczka](https://www.kaggle.com/datasets/asaniczka/fatalities-in-the-israeli-palestinian-conflict); referencia institucional: [B’Tselem](https://statistics.btselem.org/en/intro/fatalities). El enlace exacto de la descarga original no se conserva. El archivo de eventos de 2020–2023 no se mezcla: tiene otra unidad de observación.

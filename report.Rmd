@@ -1,0 +1,38 @@
+---
+title: "Víctimas registradas del conflicto Israel–Palestina"
+author: "Omar Andrés Gordillo y Andrés Salazar"
+output:
+  html_document:
+    toc: true
+    theme: readable
+    code_folding: show
+---
+
+Análisis exploratorio de la evolución temporal y el perfil demográfico de las víctimas registradas en el archivo histórico aportado. No representa una actualización del conflicto actual.
+
+## Método
+
+Lectura y validación de datos; fechas explícitas; conteos anuales y mensuales; tratamiento de valores faltantes; distribución por edad, género y región; visualización con ggplot2.
+
+```{r analysis, include=FALSE}
+source("analysis.R", local = knitr::knit_global())
+```
+
+## Resultados
+
+```{r findings, results='asis', echo=FALSE}
+cat(readLines("results/conclusiones.md", encoding = "UTF-8"), sep = "
+")
+```
+
+```{r figures, echo=FALSE, out.width='100%'}
+knitr::include_graphics(sort(list.files("figures", pattern = "[.]png$", full.names = TRUE)))
+```
+
+## Alcance y límites
+
+La unidad es un registro de víctima, no un evento. Las proporciones describen este archivo y no estiman el riesgo de morir de una población. Los años inicial y final son parciales. La cobertura y las omisiones dependen de la fuente. No se infiere causalidad ni se combinan estos registros con eventos de otra base.
+
+## Procedencia
+
+Trabajo universitario conjunto de Omar Andrés Gordillo y Andrés Salazar. Archivos de partida: `Proyecto#1OAGG.Rmd`, `Proyecto Análisis.Rmd` y `ProyectoPt2.Rmd`. CSV local: `fatalities_isr_pse_conflict_2000_to_2023.csv`. Fuente probable, por nombre y esquema: [Kaggle / asaniczka](https://www.kaggle.com/datasets/asaniczka/fatalities-in-the-israeli-palestinian-conflict); referencia institucional: [B’Tselem](https://statistics.btselem.org/en/intro/fatalities). El enlace exacto de la descarga original no se conserva. El archivo de eventos de 2020–2023 no se mezcla: tiene otra unidad de observación.
